@@ -1,0 +1,22 @@
+{
+    "version": "1.90.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.90.0/abaper_1.90.0_windows_amd64.zip",
+            "bin": [
+                "abaper.exe"
+            ],
+            "hash": "3098bcbe404cb8fa472310f2f2ebbd609760ef332d59006c6fa142bfc2d14fcf"
+        },
+        "arm64": {
+            "url": "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.90.0/abaper_1.90.0_windows_arm64.zip",
+            "bin": [
+                "abaper.exe"
+            ],
+            "hash": "3a86bd4f6cba80db4a5ec33719bb1bb5e03ef869341d79fba71a42ebe0707d90"
+        }
+    },
+    "homepage": "https://github.com/bluefunda/bluefunda-ai",
+    "license": "Apache-2.0",
+    "description": "CLI for the ABAPer platform — AI pair programmer for SAP ABAP developers"
+}

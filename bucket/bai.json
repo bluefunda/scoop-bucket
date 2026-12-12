@@ -1,0 +1,22 @@
+{
+    "version": "1.90.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.90.0/bai_1.90.0_windows_amd64.zip",
+            "bin": [
+                "bai.exe"
+            ],
+            "hash": "6da8c1bdac5912cd219ba78ba1534ca94b405024737ecfb1ab7a1ead6d2d0585"
+        },
+        "arm64": {
+            "url": "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.90.0/bai_1.90.0_windows_arm64.zip",
+            "bin": [
+                "bai.exe"
+            ],
+            "hash": "7dd3bf1cf058afde4a438b6c38509a10e88beddb97f3d94511a32d57f5707169"
+        }
+    },
+    "homepage": "https://github.com/bluefunda/bluefunda-ai",
+    "license": "Apache-2.0",
+    "description": "CLI for BlueFunda AI — context-aware AI agents for SAP operations"
+}

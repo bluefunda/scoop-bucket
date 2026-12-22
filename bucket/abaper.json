@@ -1,19 +1,19 @@
 {
-    "version": "1.94.1",
+    "version": "1.95.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.94.1/abaper_1.94.1_windows_amd64.zip",
+            "url": "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.95.0/abaper_1.95.0_windows_amd64.zip",
             "bin": [
                 "abaper.exe"
             ],
-            "hash": "ba34d2553c4346fa3008c21e09b17014bdb75abd08e16c26d55da035a62428aa"
+            "hash": "61da1c8fc6005adc36489d61e31eb427a1a0542d29b58b814e73ace521de0344"
         },
         "arm64": {
-            "url": "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.94.1/abaper_1.94.1_windows_arm64.zip",
+            "url": "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.95.0/abaper_1.95.0_windows_arm64.zip",
             "bin": [
                 "abaper.exe"
             ],
-            "hash": "bb36d199f050410346202720155d2c57c1e88d27558e0d1cff3444df751a4995"
+            "hash": "890ad8ad3d9a2f34433f0077f41698e24c182e35e81424f4ce3e5aa6c747f1ad"
         }
     },
     "homepage": "https://github.com/bluefunda/bluefunda-ai",

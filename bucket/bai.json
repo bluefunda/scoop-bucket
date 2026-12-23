@@ -1,19 +1,19 @@
 {
-    "version": "1.101.1",
+    "version": "1.102.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.101.1/bai_1.101.1_windows_amd64.zip",
+            "url": "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.102.0/bai_1.102.0_windows_amd64.zip",
             "bin": [
                 "bai.exe"
             ],
-            "hash": "6adacb1e2477c8fb685bb80468814a0bca8763f9d0f4b4c2555d021dfc08ad96"
+            "hash": "117486c498264bea47e7effba8f0f92dc7821d3c07d5797f812d9114cb5d94f5"
         },
         "arm64": {
-            "url": "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.101.1/bai_1.101.1_windows_arm64.zip",
+            "url": "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.102.0/bai_1.102.0_windows_arm64.zip",
             "bin": [
                 "bai.exe"
             ],
-            "hash": "46bd92ecebd6ae361febc45177bcbb08d3711a7984357ae56f2db1992eef5f4e"
+            "hash": "0a0aa2d30f02e8adb852c4af622c0fada63fb48c79551104955b25602099cb53"
         }
     },
     "homepage": "https://github.com/bluefunda/bluefunda-ai",

@@ -1,19 +1,19 @@
 {
-    "version": "1.102.2",
+    "version": "1.102.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.102.2/bai_1.102.2_windows_amd64.zip",
+            "url": "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.102.3/bai_1.102.3_windows_amd64.zip",
             "bin": [
                 "bai.exe"
             ],
-            "hash": "e0627ce0d6c6b25009c519527357aaf613133fb472d7249ad25ec833e1b140cf"
+            "hash": "04b9b37d1c3b7a30271c8444cff601133533739b61ba95a096abec64b90d4fb4"
         },
         "arm64": {
-            "url": "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.102.2/bai_1.102.2_windows_arm64.zip",
+            "url": "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.102.3/bai_1.102.3_windows_arm64.zip",
             "bin": [
                 "bai.exe"
             ],
-            "hash": "06605dadfea0b7b5d0da6d5cfcf0854e43937e5f2f49809829fe9412c84775b9"
+            "hash": "4a2ace3ec32343bd6fa606e51b8517c5ae8e3478efcfddbcaf4f9588399a99d0"
         }
     },
     "homepage": "https://github.com/bluefunda/bluefunda-ai",
